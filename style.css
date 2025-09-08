@@ -1,0 +1,81 @@
+
+/* GENERAL */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* NAVBAR ACTIVE */
+.nav-highlight .nav-link.active {
+  font-weight: bold;
+  color: #B9FF66 !important;
+}
+
+/* HERO */
+.hero h1 {
+  font-size: 2.5rem ;
+}
+
+@media (max-width:768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
+
+/* TRUSTED BY LOGOS */
+.logos-container {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+/* SERVICES */
+.service-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  border-radius: 45px;
+  height: 310px;
+  width: 100%;
+}
+
+.ppc {
+  background-color: #B9FF66;
+  border: 1px solid #191A23;
+}
+
+.seo {
+  background-color: #F3F3F3;
+  border: 1px solid #191A23;
+}
+
+/* WORKING PROCESS */
+.process-card {
+  padding: 20px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+.process-card:hover {
+  transform: translateY(-5px) !important;
+  background-color: #f8f9fa;
+}
+.process-card.step1 {
+  background-color: #B9FF66;
+  border: 1px solid #191A23;
+}
+
+/* TOGGLE BUTTON */
+.toggle-btn {
+  font-weight: bold;
+}
+/* CONTACT FORM */
+.contact-form h2 {
+  color: #B9FF66;
+
+}
+
+
+
